@@ -55,5 +55,7 @@ module.exports = {
     compress: true,
     port: 3002,
   },
-  devtool: "eval-source-map",
+  // Source maps only for `npm start` (webpack-dev-server). `npm run build` ships no maps: they made up about 60% of
+  // bundle.js and learners never need them.
+  devtool: process.env.WEBPACK_SERVE ? "eval-source-map" : false,
 };
