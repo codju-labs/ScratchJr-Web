@@ -8,7 +8,7 @@ const HtmlWebpackPlugin = require("html-webpack-plugin");
 
 module.exports = {
   entry: "./src/app/appEntry.js",
-  mode: "development",
+  mode: "production",
   optimization: {
     minimize: true,
     minimizer: [
@@ -55,5 +55,5 @@ module.exports = {
     compress: true,
     port: 3002,
   },
-  devtool: "eval-source-map",
+  devtool: false,
 };
